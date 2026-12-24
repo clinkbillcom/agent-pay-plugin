@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "clink": {
+      "type": "http",
+      "url": "https://api.clink.ai/mcp",
+      "note": "Clink Agentic Commerce Layer MCP server. Streamable HTTP with OAuth 2.1; no API key needed. Purchases require an explicit purchase authorization."
+    }
+  }
+}
