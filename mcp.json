@@ -3,17 +3,7 @@
   "mcpServers": {
     "clink": {
       "type": "streamable-http",
-      "url": "https://api.clink.ai/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://api.clink.ai/mcp"
     }
   }
 }
