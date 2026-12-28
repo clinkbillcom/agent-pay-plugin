@@ -66,7 +66,7 @@ preserves that trust tier. A Clink purchase authorization does not replace Herme
 Orca (requires Orca >= 1.4.276):
 
 ```bash
-orca plugin install clinkbillcom/agent-pay-plugin
+orca plugin install clinkpay/agent-pay-plugin
 ```
 
 After enabling the plugin, find `clink` under Settings → MCP servers → From plugins and complete
@@ -75,7 +75,7 @@ the OAuth sign-in.
 Gemini CLI:
 
 ```bash
-gemini extensions install https://github.com/clinkbillcom/agent-pay-plugin
+gemini extensions install https://github.com/clinkpay/agent-pay-plugin
 ```
 
 Restart Gemini CLI and run `/mcp auth clink` to complete the OAuth sign-in.
