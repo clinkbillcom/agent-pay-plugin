@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "agent-pay-plugin",
+  "name": "Clink",
+  "version": "1.0.3",
+  "description": "Clink connects your wallet to AI agents: discover products from supported merchants, check orders, and pay within an explicit purchase authorization. The Agentic Commerce Layer that lets AI agents act, buy and pay, with you in control.",
+  "author": {
+    "name": "Clink",
+    "url": "https://clinkbill.com"
+  },
+  "repository": "https://github.com/clinkbillcom/agent-pay-plugin",
+  "homepage": "https://clinkbill.com",
+  "license": "MIT",
+  "icon": "assets/clink.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "clink",
+        "url": "https://api.clink.ai/mcp"
+      }
+    ]
+  }
+}

@@ -63,6 +63,28 @@ The package marks the `clink` server `untrusted`, so Hermes asks for approval be
 write-capable call (including purchases) and refuses them in unattended runs. OAuth sign-in
 preserves that trust tier. A Clink purchase authorization does not replace Hermes approval.
 
+Orca (requires Orca >= 1.4.276):
+
+```bash
+orca plugin install clinkbillcom/agent-pay-plugin
+```
+
+After enabling the plugin, find `clink` under Settings → MCP servers → From plugins and complete
+the OAuth sign-in.
+
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/clinkbillcom/agent-pay-plugin
+```
+
+Restart Gemini CLI and run `/mcp auth clink` to complete the OAuth sign-in.
+
+Cursor:
+
+Install this repository as a Cursor plugin, then connect the `clink` MCP server in Cursor's MCP
+settings and complete the OAuth sign-in.
+
 ## Repository layout
 
 - `plugin.json` — portable Agent Plugins 1.0.0 manifest
@@ -70,6 +92,10 @@ preserves that trust tier. A Clink purchase authorization does not replace Herme
 - `.mcp.json` — Grok Build / MCP host declaration
 - `skills/clink-payment/SKILL.md` — packaged Clink skill (v2.18.8)
 - `assets/clink.png` — square plugin icon
+- `orca-plugin.json` — Orca plugin manifest
+- `gemini-extension.json` — Gemini CLI extension manifest
+- `GEMINI.md` — Gemini CLI context and purchase rules
+- `.cursor-plugin/plugin.json` — Cursor plugin manifest
 - `LICENSE` — MIT
 
 ## Links
