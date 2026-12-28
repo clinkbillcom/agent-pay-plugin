@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agent-pay-plugin",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Clink connects your wallet to AI agents: discover products from supported merchants, check orders, and pay within an explicit purchase authorization. The Agentic Commerce Layer that lets AI agents act, buy and pay, with you in control.",
   "author": {
     "name": "Clink",

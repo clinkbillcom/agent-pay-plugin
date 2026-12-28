@@ -92,6 +92,7 @@ settings and complete the OAuth sign-in.
 - `.mcp.json` — Grok Build / MCP host declaration
 - `skills/clink-payment/SKILL.md` — packaged Clink skill (v2.18.8)
 - `assets/clink.png` — square plugin icon
+- `assets/orca-cover.png` — Orca plugin cover (1600×1000)
 - `orca-plugin.json` — Orca plugin manifest
 - `gemini-extension.json` — Gemini CLI extension manifest
 - `GEMINI.md` — Gemini CLI context and purchase rules
