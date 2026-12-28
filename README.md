@@ -17,9 +17,10 @@ within an explicit purchase authorization.
 | Skill | `skills/clink-payment/SKILL.md` |
 | Icon | `assets/clink.png` (512×512) |
 
-The server exposes its tools and instructions dynamically. OAuth scopes include wallet,
-payment, instruction, refund, benefit and event reads/writes. Every payment needs a valid
-purchase authorization from the user.
+The server exposes its tools dynamically; the purchase rules are fixed in the packaged,
+pinned `clink-payment` skill. OAuth scopes include wallet, payment, instruction, refund,
+benefit and event reads/writes. Every payment needs a valid purchase authorization from the
+user.
 
 ## Install
 
@@ -50,12 +51,24 @@ Generic MCP JSON hosts:
 
 After adding the server, complete the OAuth login in your host when prompted.
 
+Hermes (plugin catalog, Hermes >= 1.0.0):
+
+```bash
+hermes plugins install agent-pay-plugin
+hermes plugins enable agent-pay-plugin
+hermes mcp login clink
+```
+
+The package marks the `clink` server `untrusted`, so Hermes asks for approval before every
+write-capable call (including purchases) and refuses them in unattended runs. OAuth sign-in
+preserves that trust tier. A Clink purchase authorization does not replace Hermes approval.
+
 ## Repository layout
 
 - `plugin.json` — portable Agent Plugins 1.0.0 manifest
 - `mcp.json` — Agent Plugins MCP declaration
 - `.mcp.json` — Grok Build / MCP host declaration
-- `skills/clink-payment/SKILL.md` — production Clink skill (v2.18.7)
+- `skills/clink-payment/SKILL.md` — packaged Clink skill (v2.18.8)
 - `assets/clink.png` — square plugin icon
 - `LICENSE` — MIT
 
