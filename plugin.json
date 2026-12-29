@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agent-pay-plugin",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Clink connects your wallet to AI agents: discover products from supported merchants, check orders, and pay within an explicit purchase authorization. The Agentic Commerce Layer that lets AI agents act, buy and pay, with you in control.",
   "author": {
     "name": "Clink",
-    "url": "https://clinkbill.com"
+    "url": "https://clink.ai"
   },
-  "homepage": "https://clinkbill.com",
+  "homepage": "https://clink.ai",
   "repository": "https://github.com/clinkpay/agent-pay-plugin",
   "license": "MIT",
   "keywords": [
@@ -32,7 +32,7 @@
         "longDescription": "Connect your Clink wallet to find products from supported merchants and check orders. Purchases require a valid purchase authorization.",
         "developerName": "Clink",
         "category": "Productivity",
-        "websiteURL": "https://clinkbill.com",
+        "websiteURL": "https://clink.ai",
         "supportURL": "https://clinkbill.com/contact",
         "privacyPolicyURL": "https://clinkbill.com/privacy",
         "termsOfServiceURL": "https://clinkbill.com/terms",

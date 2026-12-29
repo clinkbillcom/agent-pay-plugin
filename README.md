@@ -101,11 +101,11 @@ settings and complete the OAuth sign-in.
 
 ## Links
 
-- Website: https://clinkbill.com
+- Website: https://clink.ai
 - Agent quickstart: https://docs.clinkbill.com/guides/agent/quickstart
 - Privacy: https://clinkbill.com/privacy
 - Terms: https://clinkbill.com/terms
-- Production skill: https://www.clinkbill.com/SKILL.md
+- Production skill: https://www.clink.ai/SKILL.md
 
 ## License
 

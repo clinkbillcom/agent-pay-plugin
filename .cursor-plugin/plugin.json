@@ -1,12 +1,12 @@
 {
   "name": "agent-pay-plugin",
   "displayName": "Clink",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Clink connects your wallet to AI agents: discover products from supported merchants, check orders, and pay within an explicit purchase authorization. The Agentic Commerce Layer that lets AI agents act, buy and pay, with you in control.",
   "author": {
     "name": "Clink"
   },
-  "homepage": "https://clinkbill.com",
+  "homepage": "https://clink.ai",
   "repository": "https://github.com/clinkpay/agent-pay-plugin",
   "license": "MIT",
   "keywords": [
