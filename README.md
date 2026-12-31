@@ -1,4 +1,6 @@
 # Clink Agent Pay Plugin
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clinkpay-agent-pay-plugin-5d0774b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clinkpay-agent-pay-plugin-5d0774b2)
+
 
 Clink is the **Agentic Commerce Layer** that lets AI agents act, buy and pay, with you in control.
 
